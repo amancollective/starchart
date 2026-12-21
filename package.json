@@ -1,0 +1,34 @@
+{
+  "name": "starchart",
+  "version": "1.0.0",
+  "description": "Personal astrology for reflection. Starchart works out your birth chart from your date, time and place of birth, explains it in plain language, and writes a short daily note and journal prompt for you, with your own AI key. For entertainment, not predictions. You host it.",
+  "type": "module",
+  "license": "MIT",
+  "private": true,
+  "author": "Aman Dudeja (https://amandudeja.com)",
+  "homepage": "https://github.com/amancollective/starchart",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/amancollective/starchart.git"
+  },
+  "bugs": {
+    "url": "https://github.com/amancollective/starchart/issues"
+  },
+  "keywords": [
+    "astrology",
+    "birth-chart",
+    "horoscope",
+    "journal",
+    "reflection",
+    "self-hosted"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "node --watch server.mjs",
+    "start": "node server.mjs",
+    "build": "node scripts/build-engine.mjs",
+    "test": "node --test \"test/*.test.js\""
+  }
+}

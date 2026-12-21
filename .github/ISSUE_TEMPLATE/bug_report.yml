@@ -1,0 +1,35 @@
+name: Something's broken
+description: Starchart isn't doing what it should.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what did you see instead?
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where?
+      options:
+        - Entering birth details
+        - Finding a place
+        - The chart and its positions
+        - The daily note
+        - Compatibility
+        - The journal
+        - Running it on a server
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: What happened
+      description: If a position looks wrong, give the date, time and place, and where you checked it. Use a made-up person, not someone's real details. Never paste your API key. Remove anything private first.
+  - type: input
+    id: setup
+    attributes:
+      label: Browser, device or system
+      placeholder: e.g. Render, Docker, my own Mac
